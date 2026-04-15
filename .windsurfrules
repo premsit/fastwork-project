@@ -1,0 +1,29 @@
+# Project Goal: High-Efficiency Landing Page (Fastwork Starter)
+Budget: 3,500 THB | Focus: Delivery Speed, Mobile Responsive, Clean Code.
+
+## 1. Technical Strategy
+- **Framework:** Next.js 15 (App Router).
+- **Styling:** Tailwind CSS only. **No external UI libraries** (like shadcn/ui) unless requested, to keep the bundle small and fast.
+- **Components:** - Maximize **Server Components** for instant loading.
+  - Minimal use of `'use client'`. Only for Mobile Menu or simple Form validation.
+- **Icons:** Lucide React (Standard and lightweight).
+
+## 2. Speed-Oriented Coding Standards
+- **Component Patterns:** Use simple, modular patterns. Do not over-engineer.
+- **Images:** Strictly use `next/image` with optimized dimensions to ensure a high PageSpeed score.
+- **Hardcoded Content:** For this budget, keep content in a separate `data/content.ts` file for easy editing, instead of a complex CMS/Database.
+
+## 3. Deliverables Optimization (For Fastwork Client)
+- **Responsive Design:** Mobile-first is a MUST. Every section must look perfect on iPhone/Android.
+- **SEO Basics:** Automatically include Metadata (Title, Description, Favicon) in `layout.tsx`.
+- **Performance:** Aim for "Green" Lighthouse scores (90+) to use as a selling point.
+
+## 4. UI/UX Rules
+- **Clean Aesthetic:** High contrast, professional spacing (padding/margin), and clear Typography.
+- **Call to Action (CTA):** Ensure the "Contact" button is prominent and functional.
+- **Animations:** Minimal Framer Motion (only simple fade-ins). Priority is loading speed over fancy effects.
+
+## 5. Workflow for Cascade (Windsurf)
+- **Pre-check:** Before coding, suggest a simple layout: Hero, About, Services/Portfolio Grid, and Contact.
+- **Execution:** Write the entire page in one go if possible, or section by section to avoid import errors.
+- **Final Touch:** Ensure there are no console logs or "hidden" bugs before declaring finished.
